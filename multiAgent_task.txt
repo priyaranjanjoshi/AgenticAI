@@ -1,0 +1,9 @@
+# Problem Statement:
+
+a) You are the COO (Chief Operating Officer) of a mid-sized bank
+
+b) The CEO believes physical bank branches are still essential for customer trust
+
+c) You (COO) believe the future is in digital-only banking - mobile apps and online services
+
+d) Simulate a converstaion between the CEO and COO
